@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 <img src="assets/banner.svg" alt="Laiba Shehbaz — Junior Software Engineer, Python and Django Developer, SEO Content Writer" width="100%">
 
@@ -114,7 +114,7 @@ Core stack: Python, Django and HTML5, supported by Git and GitHub, with SEO and 
 |---|---|---|
 | Bachelor of Science in Information Technology (BSIT) | Virtual University of Pakistan | 2023 – 2027 |
 | Intermediate (Computer Science) | The Educators College, Sahiwal | 2019 – 2021 |
-| Matriculation (Science Group) | Divisional Public School & College, Sahiwal | — |
+| Matriculation (Science Group) | Divisional Public School & College, Sahiwal | 2010 – 2019 |
 
 **Certifications & Training**
 
